@@ -3,10 +3,10 @@
  "entries": [
   {
    "key": "rivest",
-   "claim": "Ron Rivest and John Wack gave the idea a name, software independence: \"A voting system is software independent if an (undetected) change or error in its software cannot cause an undetectable change or error in an election outcome.\"",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "claim": "Ron Rivest and John Wack gave the idea a name, software independence: \"A voting system is software-independent if an undetected change or error in its software cannot cause an undetectable change or error in an election outcome.\"",
+   "where": "p. 3 (the definition, set off as a displayed statement); also stated in the abstract on p. 1. Authors on the title page: Ronald L. Rivest and John P. Wack.",
+   "excerpt": "A voting system is software-independent if an undetected change or error in its software cannot cause an undetectable change or error in an election outcome.",
+   "link": "https://www.nist.gov/document/ronald-r-rivest-and-john-p-wack-notion-software-independence-voting-systems-july-28-2006"
   },
   {
    "key": "thompson",
@@ -18,51 +18,51 @@
   {
    "key": "kohno",
    "claim": "In 2004, a review of leaked source code for a widely used touchscreen voting machine found flaws that would let voters cast extra ballots and let insiders change votes without being detected.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract (p. 1); Section 4.5, \"Tampering with election results and linking voters with their votes\" (pp. 15-16). The paper analyzes the source code of Diebold's AccuVote-TS (Section 6, Conclusions: \"Using publicly available source code...\"); published at IEEE Symposium on Security and Privacy, May 2004.",
+   "excerpt": "We show that voters, without any insider privileges, can cast unlimited votes without being detected by any mechanisms within the voting terminal software. [...] Furthermore, the adversary’s modified votes would be indistinguishable from the true votes cast on the terminal. The attack described here is more advantageous to an adversary than the attacks in Section 4.2 and Section 4.3 because it leaves no evidence that an attack was ever mounted",
+   "link": "https://homes.cs.washington.edu/~yoshi/papers/eVoting/index.html"
   },
   {
    "key": "accubasic",
    "claim": "In 2005, Harri Hursti changed an optical scanner's results using nothing but its memory card, a finding that a review for California's Secretary of State confirmed.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 1 (Summary), pp. 1-2, bullet \"Harri Hursti's attack does work\"; \"Scope of the study\", p. 6. The report is dated February 14, 2006; it does not give the date of Hursti's demonstration.",
+   "excerpt": "Mr. Hursti’s attack on the AV-OS is definitely real. He was indeed able to change the election results by doing nothing more than modifying the contents of a memory card. [...] This investigation, requested by the office of the California Secretary of State, was to evaluate security concerns raised by the use of AccuBasic scripts (programs) stored on removable memory cards in the two systems and offer options for their amelioration.",
+   "link": "https://www.sos.texas.gov/elections/forms/security_diebold_accubasic.pdf"
   },
   {
    "key": "ttbr",
    "claim": "California's red teams concluded that all three systems they tested could be compromised, and Ohio's teams reported that they were able to \"subvert every voting system\" they were given.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 1.0, Executive Summary (first page of Bishop's Overview of Red Team Reports; the overview PDF is linked from the cited page).",
+   "excerpt": "The red teams demonstrated that, under these conditions, the technology and security of all three systems could be compromised.",
+   "link": "https://nob.cs.ucdavis.edu/bishop/notes/2007-CaSoS/index.html"
   },
   {
    "key": "everest",
    "claim": "California's red teams concluded that all three systems they tested could be compromised, and Ohio's teams reported that they were able to \"subvert every voting system\" they were given.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Executive summary, p. 4 (PDF p. 22); first-page footnote: the report was prepared \"as part of the EVEREST voting systems analysis project initiated by the Secretary of State of Ohio in the Winter of 2007.\"",
+   "excerpt": "The review teams were able to subvert every voting system we were provided in ways that would often lead to undetectable manipulation of election results.",
+   "link": "https://patrickmcdaniel.org/pubs/everest.pdf"
   },
   {
    "key": "feldman",
    "claim": "The same year, another team showed that someone with a minute of access to a touchscreen machine or its memory card could install software that steals votes, alters the machine's records to match, and spreads like a virus to other machines during normal election procedures.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract, p. 1. The paper was released September 13, 2006 and published in the 2007 USENIX/ACCURATE Electronic Voting Technology Workshop (EVT'07).",
+   "excerpt": "an attacker who gets physical access to a machine or its removable memory card for as little as one minute could install malicious code; malicious code on a machine could steal votes undetectably, modifying all records, logs, and counters to be consistent with the fraudulent vote count it creates. An attacker could also create malicious code that spreads automatically and silently from machine to machine during normal election activities—a voting-machine virus.",
+   "link": "https://jhalderm.com/pub/papers/ts-evt07.pdf"
   },
   {
    "key": "appel2008",
    "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Executive Summary, p. 1 (opening paragraph and item I).",
+   "excerpt": "The Sequoia AVC Advantage is a direct-recording electronic (DRE) voting machine used in New Jersey, Pennsylvania, and other states. I. The AVC Advantage 9.00 is easily “hacked,” by the installation of fraudulent firmware.",
+   "link": "https://www.cs.princeton.edu/~appel/papers/advantage-insecurities-redacted.pdf"
   },
   {
    "key": "checkoway",
    "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract and Introduction, p. 1.",
+   "excerpt": "we demonstrate that an attacker can induce the AVC Advantage to misbehave in arbitrary ways — including changing the outcome of an election — by means of a memory cartridge containing a specially-formatted payload. [...] recent variants, whose hardware differs mainly in featuring a daughterboard enabling audio voting for the blind [3], are still used in New Jersey, Louisiana, and elsewhere.",
+   "link": "https://jhalderm.com/pub/papers/avc-evt09.pdf"
   },
   {
    "key": "wolchok",
@@ -74,16 +74,16 @@
   {
    "key": "defcon27",
    "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Executive Summary, finding 2 (p. 7) and finding 3 (p. 8).",
+   "excerpt": "This is especially important because current optical scan paper ballot scanners (including those at the Voting Village) are known to be vulnerable in practice to compromise. [...] Participants in the Voting Village found that both BMD models were vulnerable to practical attack.",
+   "link": "https://harris.uchicago.edu/files/def_con_27_voting_village_report.pdf"
   },
   {
    "key": "cisa-icx",
    "claim": "In 2022, the federal Cybersecurity and Infrastructure Security Agency published nine vulnerabilities in a touchscreen ballot-marking device, found by two of these researchers.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 1 (Summary); Section 2.2 (Vulnerability Overview), nine numbered vulnerabilities 2.2.1-2.2.9 (CVE-2022-1739 through CVE-2022-1747); Section 2.4 (Researcher). Advisory last revised June 3, 2022.",
+   "excerpt": "This advisory identifies vulnerabilities affecting versions of the Dominion Voting Systems Democracy Suite ImageCast X, which is an in-person voting system used to allow voters to mark their ballot. [...] J. Alex Halderman, University of Michigan, and Drew Springall, Auburn University, reported these vulnerabilities to CISA.",
+   "link": "https://www.cisa.gov/uscert/ics/advisories/icsa-22-154-01"
   },
   {
    "key": "nasem",
@@ -109,9 +109,9 @@
   {
    "key": "atkeson",
    "claim": "But no batch was off by more than 6 ballots, and the differences canceled out across candidates.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Part III. Fig. 1 discussion, p. 52 (machine vs. hand count); p. 63 (first vs. second hand count, Fig. 2 discussion); p. 64 (Table 3.8 discussion). Note the p. 52 range of -7 to 4 compares machine and hand counts; the \"6 ballots\" on p. 63 compares the two hand counts.",
+   "excerpt": "Deviations around 0 were generally small and cancelled out, suggesting no bias either for or against a party or candidate. [...] The highest differences are a mere 6 ballots off any one count. [...] we find that the deviations for or against a particular candidate or party are very small, appear to be random, and tend to cancel each other out.",
+   "link": "https://www.unm.edu/~atkeson/assets/new_mexico_report_revised_oct09.pdf"
   },
   {
    "key": "ri-pilot",
@@ -123,9 +123,9 @@
   {
    "key": "ans-reeves",
    "claim": "A study of New Hampshire recounts from 1946 to 2002 estimated that a race decided by less than about half a percent has a real chance of flipping on a recount, and suggested treating 0.5% as a minimum threshold for automatic recounts.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section on tabulation errors and recount standards, p. 8 (last paragraphs before the conclusion). Title: Evidence from New Hampshire Elections 1946-2002.",
+   "excerpt": "Assuming a uniform distribution of tabulation errors, any race decided by less than .5 percent of the vote will have a non-trivial probability of being reversed in a recount. [...] State election officials and courts should treat an automatic recount standard of .5 percent as a minimum threshold, rather than an absolute standard.",
+   "link": "https://vote.caltech.edu/documents/133/vtp_wp11.pdf"
   },
   {
    "key": "byrne-greene-everett",
@@ -151,9 +151,9 @@
   {
    "key": "ga-image-2024",
    "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Executive Summary, p. 4 (first-listed findings and Table 1, Summary Ballots Audited); Table 2 and Table 3, p. 5.",
+   "excerpt": "A single discrepancy was identified in the audit with ImageCast X ballots and was traced back to a county adjudication mistake with a write-in vote (i.e. human error). [...] Summary Ballots Audited 5,025,863",
+   "link": "https://blog.citp.princeton.edu/wp-content/uploads/sites/952/2026/04/georgia_ballot_image_audit_report_-_november_general_0.pdf"
   },
   {
    "key": "ga-image-2025",
@@ -165,30 +165,30 @@
   {
    "key": "ga-image-2026",
    "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Executive Summary, p. ii (May 19 elections) and p. iv (June 16 runoff); Table 1 and Table 2 (p. iii); Table 4 and Table 5 (p. v).",
+   "excerpt": "16 summary ballots had discrepancies between the human readable portion and the tabulated interpretation, none of which impacted election outcomes in any contest: 13 were due to different versions of election definitions between one ballot marking device and one scanner in two counties, and 3 were due to a tabulation issue in one county. [...] No summary ballots had discrepancies between the human readable portion and the tabulated interpretation.",
+   "link": "https://sos.ga.gov/sites/default/files/2026-07/FINAL%20Georgia%20Image%20Audit%20Report.pdf"
   },
   {
    "key": "sc-image-2026",
    "claim": "Most were marks the scanner missed that auditors judged to be clear votes.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 2 (Findings), \"Voter Intent and Human Error\", p. 3.",
+   "excerpt": "All 31 discrepancies reported here resulted from adjudication differences, marginal marks, or human error. Of these, 26 discrepancies resulted from Enhanced Audit reading marks made by a voter that were not picked up by the original scan but represent clear expressions of voter intent.",
+   "link": "https://scvotes.gov/wp-content/uploads/2026/06/1.SC_ImageAuditRpt_June2026.pdf"
   },
   {
    "key": "sc-image-2026",
    "claim": "In South Carolina's audit, 21 of about 841,000 printed ballots had no readable list of the voter's choices, even though the scanners had accepted and counted their barcodes.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 2 (Findings), \"Unreadable Summary Ballots\", p. 4; Table 2 (p. iii): Summary Ballot, 841,485 ballots, 21 unreadable images.",
+   "excerpt": "There were 21 summary ballots across 13 counties that did not have legible, human-readable selections present. All of these ballots retained their barcodes, and thus were accepted by the scanner, but it was not possible to perform OCR or human review due to the lack of text.",
+   "link": "https://scvotes.gov/wp-content/uploads/2026/06/1.SC_ImageAuditRpt_June2026.pdf"
   },
   {
    "key": "bmd-detect",
    "claim": "When voters also brought a list of the candidates they planned to vote for, most noticed the altered ballot: in the strongest version, 71% reported it on an exit survey and 86% told a poll worker.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract (p. 1); Table I, Section IV.B (p. 7): experiment E9, \"Slate with script variant 3\", N = 21: 95.2% observed examining ballot, 71.4% reported error on exit survey, 85.7% reported error to poll worker. (E8, slate with script variant 2, N = 13: 38.5% and 38.5%.)",
+   "excerpt": "Verbally instructing voters to review the printouts and providing a written slate of candidates for whom to vote both significantly increased review and reporting rates [...] E9: Slate with script variant 3 21 95.2% 71.4% 85.7%",
+   "link": "https://mbernhard.com/papers/bmd-verifiability-sp20.pdf"
   },
   {
    "key": "appel-demillo-stark",
@@ -200,30 +200,30 @@
   {
    "key": "unclearballot",
    "claim": "Researchers showed that malicious code in a scanner driver or election computer can alter the marks in ballot images so they show votes for a different candidate, and concluded that audits have to look at the physical ballots.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract, p. 1.",
+   "excerpt": "We show that image audits can be reliably defeated by an attacker who can run malicious code on the voting machines or election management system. [...] We also show that the attack can be delivered in the form of a malicious Windows scanner driver [...] These results demonstrate that post-election audits must inspect physical ballots, not merely ballot images, if they are to strongly defend against computer-based attacks on widely used voting systems.",
+   "link": "https://mbernhard.com/papers/unclearballot.pdf"
   },
   {
    "key": "mebane-bernhard",
    "claim": "Handling mistakes happen too: in Wisconsin's 2016 presidential recount, local officials' minutes cited lost ballots in 23 wards and ballots found during the recount in 72.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 2, Table 5 and its note, p. 3. The table's N column is \"Number of occurrences of each reason\".",
+   "excerpt": "Note: mean of nonzero differences between the recounted and original vote count in Wisconsin wards. a Number of occurrences of each reason. Multiple reasons are cited for some wards. [...] Ballots found during recount 72 1.38 3.38 [...] Lost ballots 23 −1.43 −1.17",
+   "link": "https://mbernhard.com/papers/recount2016.pdf"
   },
   {
    "key": "eac-custody",
    "claim": "Containers are sealed and logged, ballots change hands only with more than one person present, and the number of ballots is reconciled against the number of voters who signed in.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Introduction, p. 3 (two witnesses); p. 7 (chain of custody forms, two signatures); Paper Ballots checklist, p. 8 (sealed containers; reconciliation).",
+   "excerpt": "most election materials require at least two witnesses when being transferred [...] should document each time that an item changes custody or a procedure has been followed. [...] All ballot containers and materials have been properly sealed. [...] The total number of voted paper ballots has been reconciled against the total number of voters.",
+   "link": "https://www.eac.gov/election-officials/chain-custody-best-practices"
   },
   {
    "key": "stark-wagner",
    "claim": "Checking that these steps were actually followed is sometimes called a compliance audit, and it comes before any count of the paper.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section on audits, subsection B \"Compliance audits\", p. 3.",
+   "excerpt": "Normally, we rely upon other election processes to protect the audit trail. These processes include two-person chain-of-custody rules, tamper-evident seals, ballot accounting, and other procedural methods. The purpose of a compliance audit is to check whether these steps were properly followed. [...] If the election passes the compliance audit, we may proceed to the risk-limiting audit.",
+   "link": "https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf"
   },
   {
    "key": "votebeat-hamtramck-25",
@@ -235,16 +235,16 @@
   {
    "key": "votebeat-hamtramck-26",
    "claim": "After nearly a year in court, the ballots were counted in October 2026 and put Muhith Mahmood ahead by 12 in an unofficial count.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Article body, paragraphs 1-2 and 'new count' paragraph; published October 16, 2026 (Votebeat). The article says Mahmood \"was named the unofficial winner.\"",
+   "excerpt": "The new count, conducted at a meeting of the Wayne County Board of Canvassers on Friday, shows that Mahmood won 2,089 votes while Alharbi won 2,077. [...] Cheers erupted during the meeting when Mahmood, who it is believed would be the city’s first Bangladeshi mayor (Hamtramck has a significant Bangladeshi population), was named the unofficial winner.",
+   "link": "https://www.votebeat.org/michigan/2026/10/16/hamtramck-mayor-election-2025-overturned-alharbi-mahmood/"
   },
   {
    "key": "azfamily-chandler-26",
    "claim": "The county sent replacement printers, took the originals for forensic examination, and said that while it \"may simply be human error,\" it would work with law enforcement on the investigation.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Article body, paragraphs 1-3; published October 16, 2026 (AZFamily).",
+   "excerpt": "After the inspector told the recorder’s office, replacement equipment was sent to the early voting location. The original equipment was then returned for a forensic exam, officials said. [...] “While this may simply be human error, we will work with law enforcement and update the public upon completion of the investigation,” a spokesperson with the Maricopa County Recorder’s Office said in a written statement.",
+   "link": "https://www.azfamily.com/2026/10/17/tampering-or-human-error-chandler-voting-equipment-investigated/"
   },
   {
    "key": "walker22-logic",
