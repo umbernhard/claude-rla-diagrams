@@ -1,0 +1,264 @@
+{
+ "page": "why-paper.html",
+ "entries": [
+  {
+   "key": "rivest",
+   "claim": "Ron Rivest and John Wack gave the idea a name, software independence: \"A voting system is software independent if an (undetected) change or error in its software cannot cause an undetectable change or error in an election outcome.\"",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "thompson",
+   "claim": "In a famous 1984 lecture, Ken Thompson showed how a tampered compiler, the program that turns source code into a working program, could slip a hidden back door into the programs it builds, including new copies of itself, while the source code stays clean.",
+   "where": "Communications of the ACM 27(8), p. 763, Stage III (Figure 3.3 description) and Moral section",
+   "excerpt": "The replacement code is a Stage I self-reproducing program that inserts both Trojan horses into the compiler. [...] We can now remove the bugs from the source of the compiler and the new binary will reinsert the bugs whenever it is compiled. Of course, the login command will remain bugged with no trace in source anywhere.",
+   "link": "https://inst.eecs.berkeley.edu/~cs161/fa08/papers/p761-thompson.pdf"
+  },
+  {
+   "key": "kohno",
+   "claim": "In 2004, a review of leaked source code for a widely used touchscreen voting machine found flaws that would let voters cast extra ballots and let insiders change votes without being detected.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "accubasic",
+   "claim": "In 2005, Harri Hursti changed an optical scanner's results using nothing but its memory card, a finding that a review for California's Secretary of State confirmed.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ttbr",
+   "claim": "California's red teams concluded that all three systems they tested could be compromised, and Ohio's teams reported that they were able to \"subvert every voting system\" they were given.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "everest",
+   "claim": "California's red teams concluded that all three systems they tested could be compromised, and Ohio's teams reported that they were able to \"subvert every voting system\" they were given.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "feldman",
+   "claim": "The same year, another team showed that someone with a minute of access to a touchscreen machine or its memory card could install software that steals votes, alters the machine's records to match, and spreads like a virus to other machines during normal election procedures.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "appel2008",
+   "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "checkoway",
+   "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "wolchok",
+   "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "defcon27",
+   "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "cisa-icx",
+   "claim": "In 2022, the federal Cybersecurity and Infrastructure Security Agency published nine vulnerabilities in a touchscreen ballot-marking device, found by two of these researchers.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "nasem",
+   "claim": "In 2018, the National Academies of Sciences, Engineering, and Medicine recommended that all U.S. elections use human-readable paper ballots and that states require risk-limiting audits before certifying results.",
+   "where": "Chapter 4, Recommendation 4.12 (p. 80); Chapter 5, Recommendation 5.8 (chapter pp. 85-106). Read online at the National Academies Press.",
+   "excerpt": "All local, state, and federal elections should be conducted using human-readable paper ballots by the 2020 presidential election. [...] States should mandate risk-limiting audits prior to the certification of election results.",
+   "link": "https://www.nationalacademies.org/read/25120/chapter/6 (Rec. 4.12); https://www.nationalacademies.org/read/25120/chapter/7 (Rec. 5.8)"
+  },
+  {
+   "key": "goggin",
+   "claim": "The errors were small, though: on average about 1.4% of the ballots, ranging from about 0.5% with the more structured procedure to about 2% with the other.",
+   "where": "Results, \"Accuracy (effectiveness)\", p. 46; Table 1, Candidate Total Error by Procedure (Read-and-Mark 0.48%, Sort-and-Stack 2.13%). Same page: error counts \"were divided by the total number of ballots (120 in all cases) and multiplied by 100\".",
+   "excerpt": "The average error percentage for the total number of valid ballots is 1.2% (SE = 0.28%), and the average error percentage for candidate counts is 1.4% (SE = 0.30%).",
+   "link": "https://copswiki.org/w/pub/Common/M1725/GogginByrneG_12.pdf"
+  },
+  {
+   "key": "ans2018",
+   "claim": "A study of two statewide recounts in Wisconsin found the original tallies and the recounts differed by a fraction of a percent, and that paper ballots counted by scanners were more accurate than paper ballots counted by hand.",
+   "where": "Abstract, p. 100 (Election Law Journal 17(2)); see also Table 2, p. 105, and Tables 6-7, pp. 111-113. Read in the MIT DSpace copy (final published version).",
+   "excerpt": "Using the measure of absolute differences between the original tally and the recount, we find an error rate at the reporting unit level of 0.21% in 2011 and 0.59% in 2016. The 2016 error rate drops to 0.17% when write-in votes are removed from the analysis. We also find that paper ballots originally counted with optical scanners were counted more accurately than ballots originally counted by hand.",
+   "link": "https://hdl.handle.net/1721.1/134277"
+  },
+  {
+   "key": "atkeson",
+   "claim": "But no batch was off by more than 6 ballots, and the differences canceled out across candidates.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ri-pilot",
+   "claim": "The final hand counts matched the original results exactly.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ans-reeves",
+   "claim": "A study of New Hampshire recounts from 1946 to 2002 estimated that a race decided by less than about half a percent has a real chance of flipping on a recount, and suggested treating 0.5% as a minimum threshold for automatic recounts.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "byrne-greene-everett",
+   "claim": "In a laboratory study, voters made mistakes on just over 1.5% of their choices on paper ballots.",
+   "where": "Discussion, p. 179; also Related and Previous Research, p. 173 (per-contest error rates of the authors' two earlier paper-ballot studies) and Methods, p. 174 (directed condition).",
+   "excerpt": "Paper ballots appear to have generally good usability; overall error rate for paper was just over 1.5%, which is not only lower than the error rate for lever machines and punch cards, but lower than the rates found for commercial DREs [9].",
+   "link": "https://doi.org/10.1145/1240624.1240653"
+  },
+  {
+   "key": "brennan-2011",
+   "claim": "After New York's 2010 election, the Brennan Center estimated that more than 60,000 votes were lost this way statewide.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "bajcsy",
+   "claim": "A NIST study of ballots from a 2009 California election found that about 4.9% of marks were \"marginal\": check marks, crosses, and partial or light fills that a scanner can't reliably classify.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ga-image-2024",
+   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ga-image-2025",
+   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ga-image-2026",
+   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "sc-image-2026",
+   "claim": "Most were marks the scanner missed that auditors judged to be clear votes.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "sc-image-2026",
+   "claim": "In South Carolina's audit, 21 of about 841,000 printed ballots had no readable list of the voter's choices, even though the scanners had accepted and counted their barcodes.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "bmd-detect",
+   "claim": "When voters also brought a list of the candidates they planned to vote for, most noticed the altered ballot: in the strongest version, 71% reported it on an exit survey and 86% told a poll worker.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "appel-demillo-stark",
+   "claim": "Appel, DeMillo and Stark argue that audits of current ballot-marking device printouts cannot make them a trustworthy record, and that even parallel testing could at best make them contestable, not defensible.",
+   "where": "Accepted manuscript dated February 14, 2020: Section 2 (Background), p. 10; Section 5, p. 17; Section 6, p. 20.",
+   "excerpt": "BMD printout is not a trustworthy record | p. 17: In all BMD systems currently on the market, and in all BMD systems certified by the EAC, the printed ballot or ballot summary is the only channel by which voters can verify the correct recording of their ballots, independently of the computers. The analysis in this paper applies to all of those BMD systems. | p. 20: With a sufficiently high rate of parallel testing, and a sufficiently sophisticated randomization of auditor behavior, it may be possible to make BMDs with parallel testing contestable: an audit could detect and prove mismarking of paper ballots. But BMDs with parallel testing is not defensible.",
+   "link": "https://www.stat.berkeley.edu/~stark/Preprints/appelEtal20.pdf"
+  },
+  {
+   "key": "unclearballot",
+   "claim": "Researchers showed that malicious code in a scanner driver or election computer can alter the marks in ballot images so they show votes for a different candidate, and concluded that audits have to look at the physical ballots.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "mebane-bernhard",
+   "claim": "Handling mistakes happen too: in Wisconsin's 2016 presidential recount, local officials' minutes cited lost ballots in 23 wards and ballots found during the recount in 72.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "eac-custody",
+   "claim": "Containers are sealed and logged, ballots change hands only with more than one person present, and the number of ballots is reconciled against the number of voters who signed in.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "stark-wagner",
+   "claim": "Checking that these steps were actually followed is sometimes called a compliance audit, and it comes before any count of the paper.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "votebeat-hamtramck-25",
+   "claim": "In the November 2025 mayoral election in Hamtramck, Michigan, 37 absentee ballots were never taken out of their envelopes and counted on election night, which officials blamed on human error at the counting board.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "votebeat-hamtramck-26",
+   "claim": "After nearly a year in court, the ballots were counted in October 2026 and put Muhith Mahmood ahead by 12 in an unofficial count.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "azfamily-chandler-26",
+   "claim": "The county sent replacement printers, took the originals for forensic examination, and said that while it \"may simply be human error,\" it would work with law enforcement on the investigation.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "walker22-logic",
+   "claim": "The paper would still show what the voter meant, but since the printers had presumably already passed their pre-election logic and accuracy testing, nothing before the audit would be likely to catch it.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "wallach19-security",
+   "claim": "Wallach argues careful design and auditing can manage the risk.",
+   "where": "Section 8 (Discussion and Conclusions), p. 11 (arXiv v2).",
+   "excerpt": "can be mitigated through human-centered ballot design, careful auditing procedures, and suitable election emergency laws.",
+   "link": "https://arxiv.org/abs/1908.01897"
+  }
+ ]
+}

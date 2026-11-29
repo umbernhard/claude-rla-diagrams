@@ -1,0 +1,61 @@
+{
+ "page": "sampling.html",
+ "entries": [
+  {
+   "key": "falk-konold",
+   "claim": "The page generates the made-up rows to copy what studies find when people try to write down a random sequence: they switch between the two options more often than chance would, and they avoid long streaks.",
+   "where": "Abstract, p. 301; \"Subjective Randomness Research: Main Findings\", p. 302",
+   "excerpt": "People attempting to generate random sequences usually produce more alternations than expected by chance. [...] The sequences that participants produce when they attempt to simulate a random process contain too many short runs, relative to randomness.",
+   "link": "https://srri.umass.edu/sites/srri/files/FalkKonold1997/index.pdf"
+  },
+  {
+   "key": "barhillel-wagenaar",
+   "claim": "The page generates the made-up rows to copy what studies find when people try to write down a random sequence: they switch between the two options more often than chance would, and they avoid long streaks.",
+   "where": "Abstract, p. 428; \"The Basic Findings\", p. 434 (quoting Lopes and Oden).",
+   "excerpt": "People’s notion of randomness is biased in that they see clumps or streaks in truly random series and expect more alternation, or shorter runs, than are there. Similarly, they produce series with higher than expected alternation rates. [...] The second is that “human produced sequences have too few symmetries and long runs, too many alternations among events, and too much balancing of event frequencies over relatively short regions” [29, p. 392].",
+   "link": "https://www.sciencedirect.com/science/article/pii/019688589190029I"
+  },
+  {
+   "key": "spotify-shuffle",
+   "claim": "Their conclusion: \"they don't like perfect randomness.\"",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "co-seed",
+   "claim": "In Colorado, for example, the seed is a number of at least 20 digits, made at a public meeting after Election Day by rolling a ten-sided die once per digit, and members of the public are invited to do the rolling.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "ri-pilot",
+   "claim": "Rhode Island's 2019 audit pilots did the same: observers rolled 20 ten-sided dice in public, which took about 14 minutes.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "hall08-improving",
+   "claim": "California's long-standing 1% manual tally, for example, hand counts every ballot from a randomly chosen 1% of precincts.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "evil-zombies",
+   "claim": "Careful audits treat it as the ballot most damaging to the reported outcome, so a missing ballot can only make the audit harder to pass, never easier.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  },
+  {
+   "key": "kir-4",
+   "claim": "Second, the manifest has to be checked against records the voting system didn't produce: how many ballots are in each container, reconciled against how many voters checked in or had a mail ballot accepted.",
+   "where": "",
+   "excerpt": "",
+   "link": ""
+  }
+ ]
+}

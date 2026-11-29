@@ -110,6 +110,7 @@
    "venue": "National Academies Press",
    "year": 2018,
    "doi": "10.17226/25120",
+   "fulltext": "https://www.nationalacademies.org/read/25120",
    "note": "Recommendations 4.11, 4.12 and 5.8.",
    "source": "checked against the document or its publisher"
   },
@@ -502,6 +503,8 @@
    "venue": "Election Law Journal 19(3):432–450",
    "year": 2020,
    "doi": "10.1089/elj.2019.0619",
+   "fulltext": "https://www.stat.berkeley.edu/~stark/Preprints/appelEtal20.pdf",
+   "note": "The full-text link is the authors’ accepted manuscript (February 14, 2020), titled “Ballot-Marking Devices (BMDs) Cannot Assure the Will of the Voters.”",
    "source": "checked against the document or its publisher"
   },
   {
@@ -953,6 +956,7 @@
    "venue": "Election Law Journal 11(1):36–51",
    "year": 2012,
    "doi": "10.1089/elj.2010.0098",
+   "fulltext": "https://copswiki.org/w/pub/Common/M1725/GogginByrneG_12.pdf",
    "source": "checked against the document or its publisher"
   },
   {
@@ -983,6 +987,7 @@
    "venue": "Election Law Journal 17(2):100–116",
    "year": 2018,
    "doi": "10.1089/elj.2017.0440",
+   "fulltext": "https://hdl.handle.net/1721.1/134277",
    "source": "checked against the document or its publisher"
   },
   {
@@ -2837,6 +2842,7 @@
    "venue": "ACM CHI 2007, pp. 171–180",
    "year": 2007,
    "doi": "10.1145/1240624.1240653",
+   "fulltext_note": "No open copy found (searched 2026-11-29: ACM Digital Library, which refused automated access; OpenAlex and Semantic Scholar, which both list it as closed access; web searches for the title and for a copy on the authors’ Rice CHIL lab site, chil.rice.edu, whose expired security certificate blocked access).",
    "source": "checked against the document or its publisher"
   },
   {
@@ -2928,6 +2934,7 @@
    "venue": "Communications of the ACM 27(8):761–763",
    "year": 1984,
    "doi": "10.1145/358198.358210",
+   "fulltext": "https://inst.eecs.berkeley.edu/~cs161/fa08/papers/p761-thompson.pdf",
    "note": "Turing Award lecture: a compromised compiler can hide a back door that source code review won’t find.",
    "source": "checked against the document or its publisher"
   },
@@ -7849,6 +7856,7 @@
    "venue": "Psychological Review 104(2):301–318",
    "year": 1997,
    "doi": "10.1037/0033-295X.104.2.301",
+   "fulltext": "https://srri.umass.edu/sites/srri/files/FalkKonold1997/index.pdf",
    "note": "People judge sequences that switch more often than chance as the most random.",
    "source": "Crossref record for the DOI"
   },
@@ -7860,6 +7868,7 @@
    "venue": "Advances in Applied Mathematics 12(4):428–454",
    "year": 1991,
    "doi": "10.1016/0196-8858(91)90029-I",
+   "fulltext": "https://www.sciencedirect.com/science/article/pii/019688589190029I",
    "note": "Review of how people produce and judge random sequences.",
    "source": "Crossref record for the DOI"
   },
