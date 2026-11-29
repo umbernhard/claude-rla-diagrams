@@ -17,14 +17,14 @@
   },
   {
    "key": "kohno",
-   "claim": "In 2004, a review of leaked source code for a widely used touchscreen voting machine found flaws that would let voters cast extra ballots and let insiders change votes without being detected.",
+   "claim": "In 2004, a review of publicly available source code for a widely used touchscreen voting machine found flaws that would let voters cast extra ballots and let insiders change votes without being detected.",
    "where": "Abstract (p. 1); Section 4.5, \"Tampering with election results and linking voters with their votes\" (pp. 15-16). The paper analyzes the source code of Diebold's AccuVote-TS (Section 6, Conclusions: \"Using publicly available source code...\"); published at IEEE Symposium on Security and Privacy, May 2004.",
    "excerpt": "We show that voters, without any insider privileges, can cast unlimited votes without being detected by any mechanisms within the voting terminal software. [...] Furthermore, the adversary’s modified votes would be indistinguishable from the true votes cast on the terminal. The attack described here is more advantageous to an adversary than the attacks in Section 4.2 and Section 4.3 because it leaves no evidence that an attack was ever mounted",
    "link": "https://homes.cs.washington.edu/~yoshi/papers/eVoting/index.html"
   },
   {
    "key": "accubasic",
-   "claim": "In 2005, Harri Hursti changed an optical scanner's results using nothing but its memory card, a finding that a review for California's Secretary of State confirmed.",
+   "claim": "Harri Hursti showed he could change an optical scanner's results using nothing but its memory card, and a 2006 review for California's Secretary of State confirmed it.",
    "where": "Section 1 (Summary), pp. 1-2, bullet \"Harri Hursti's attack does work\"; \"Scope of the study\", p. 6. The report is dated February 14, 2006; it does not give the date of Hursti's demonstration.",
    "excerpt": "Mr. Hursti’s attack on the AV-OS is definitely real. He was indeed able to change the election results by doing nothing more than modifying the contents of a memory card. [...] This investigation, requested by the office of the California Secretary of State, was to evaluate security concerns raised by the use of AccuBasic scripts (programs) stored on removable memory cards in the two systems and offer options for their amelioration.",
    "link": "https://www.sos.texas.gov/elections/forms/security_diebold_accubasic.pdf"
@@ -45,7 +45,7 @@
   },
   {
    "key": "feldman",
-   "claim": "The same year, another team showed that someone with a minute of access to a touchscreen machine or its memory card could install software that steals votes, alters the machine's records to match, and spreads like a virus to other machines during normal election procedures.",
+   "claim": "Another team showed that someone with a minute of access to a touchscreen machine or its memory card could install software that steals votes, alters the machine's records to match, and spreads like a virus to other machines during normal election procedures.",
    "where": "Abstract, p. 1. The paper was released September 13, 2006 and published in the 2007 USENIX/ACCURATE Electronic Voting Technology Workshop (EVT'07).",
    "excerpt": "an attacker who gets physical access to a machine or its removable memory card for as little as one minute could install malicious code; malicious code on a machine could steal votes undetectably, modifying all records, logs, and counters to be consistent with the fraudulent vote count it creates. An attacker could also create malicious code that spreads automatically and silently from machine to machine during normal election activities—a voting-machine virus.",
    "link": "https://jhalderm.com/pub/papers/ts-evt07.pdf"
@@ -67,9 +67,9 @@
   {
    "key": "wolchok",
    "claim": "Later studies found similar problems in machines used in New Jersey and India, and in equipment examined at public hacking events.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract and Section 1 (Introduction), p. 1. This paper supports the India clause only (an analysis of a real Indian EVM); the New Jersey and hacking-event clauses are carried by the other citations at the end of that clause.",
+   "excerpt": "We conclude that in spite of the machines’ simplicity and minimal software trusted computing base, they are vulnerable to serious attacks that can alter election results and violate the secrecy of the ballot. We demonstrate two attacks, implemented using custom hardware, which could be carried out by dishonest election insiders or other criminals with only brief physical access to the machines.",
+   "link": "https://jhalderm.com/pub/papers/evm-ccs10.pdf"
   },
   {
    "key": "defcon27",
@@ -80,7 +80,7 @@
   },
   {
    "key": "cisa-icx",
-   "claim": "In 2022, the federal Cybersecurity and Infrastructure Security Agency published nine vulnerabilities in a touchscreen ballot-marking device, found by two of these researchers.",
+   "claim": "In 2022, the federal Cybersecurity and Infrastructure Security Agency published nine vulnerabilities in a touchscreen ballot-marking device, reported to it by Alex Halderman, an author of two of the studies above, and Drew Springall.",
    "where": "Section 1 (Summary); Section 2.2 (Vulnerability Overview), nine numbered vulnerabilities 2.2.1-2.2.9 (CVE-2022-1739 through CVE-2022-1747); Section 2.4 (Researcher). Advisory last revised June 3, 2022.",
    "excerpt": "This advisory identifies vulnerabilities affecting versions of the Dominion Voting Systems Democracy Suite ImageCast X, which is an in-person voting system used to allow voters to mark their ballot. [...] J. Alex Halderman, University of Michigan, and Drew Springall, Auburn University, reported these vulnerabilities to CISA.",
    "link": "https://www.cisa.gov/uscert/ics/advisories/icsa-22-154-01"
@@ -116,9 +116,9 @@
   {
    "key": "ri-pilot",
    "claim": "The final hand counts matched the original results exactly.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Applies to the Cranston batch-comparison pilot named in the preceding page sentence.Batch comparison results, p. 38 (section 3, \"Batch Comparison\"). Section on pilot selection: Cranston was chosen for the batch comparison method.",
+   "excerpt": "In a few batches the two hashmarkers’ counts did not match, in those cases, the teams had to recount those batches. Likewise, a sort-and-stack team had to redo the process for one contest because, while re-checking the stacks, they realized that they had mixed up stacks between candidates. Both methods produced results that matched the original results exactly, proving that the methods, officials, and supervision were all effective.",
+   "link": "https://www.brennancenter.org/our-work/research-reports/pilot-implementation-study-risk-limiting-audit-methods-state-rhode-island"
   },
   {
    "key": "ans-reeves",
@@ -136,50 +136,50 @@
   },
   {
    "key": "brennan-2011",
-   "claim": "After New York's 2010 election, the Brennan Center estimated that more than 60,000 votes were lost this way statewide.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "claim": "After New York's 2010 election, the Brennan Center reported that about 20,000 voters in New York State lost their votes for governor this way, and that 30,000 to 40,000 more votes were lost in other contests.",
+   "where": "Section I (Executive Summary), second paragraph.",
+   "excerpt": "Specifically, about 20,000 voters in New York State did not have their votes for governor counted because the machines read their choices as “overvotes” – the invalid selection of more than one candidate. Even more votes were lost in other contests – 30,000 to 40,000 more.",
+   "link": "https://www.brennancenter.org/our-work/research-reports/design-deficiencies-and-lost-votes"
   },
   {
    "key": "bajcsy",
-   "claim": "A NIST study of ballots from a 2009 California election found that about 4.9% of marks were \"marginal\": check marks, crosses, and partial or light fills that a scanner can't reliably classify.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "claim": "It flagged as many as 4.9% of the marks.",
+   "where": "The preceding page sentence says the NIST study used a deliberately lenient automatic screen to flag possibly marginal marks (neither clearly a vote nor clearly not one), such as crosses and partly or lightly filled ovals.Abstract (p. ii); Section 1, Figure 1 caption and EAC definition (p. 2); Section 3.2, \"Unsupervised Learning to Detect Marginal Marks\" (pp. 5-6).",
+   "excerpt": "These threshold values were designed to be lenient in order to keep as many atypical marks as possible. This analysis resulted in 461 marginal marks, 4984 non-votes, and 4431 votes. The marginal marks constituted about 4.9 % of total ballot marks. [...] defines marginal marks as “neither clearly countable as a vote nor clearly countable as a non-vote”",
+   "link": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8069.pdf"
   },
   {
    "key": "ga-image-2024",
-   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
-   "where": "Executive Summary, p. 4 (first-listed findings and Table 1, Summary Ballots Audited); Table 2 and Table 3, p. 5.",
+   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, and the reports explain 17 of them: one was a county's mistake in adjudicating a write-in vote, 13 came from different versions of the election definitions (the machine's description of what is on the ballot) on one ballot-marking device and one scanner in two counties, and 3 came from a tabulation problem in one county.",
+   "where": "This report supports: 1 discrepancy among 5,025,863 printed ballots, caused by a county adjudication mistake with a write-in vote (the first cause).Executive Summary, p. 4 (first-listed findings and Table 1, Summary Ballots Audited); Table 2 and Table 3, p. 5.",
    "excerpt": "A single discrepancy was identified in the audit with ImageCast X ballots and was traced back to a county adjudication mistake with a write-in vote (i.e. human error). [...] Summary Ballots Audited 5,025,863",
    "link": "https://blog.citp.princeton.edu/wp-content/uploads/sites/952/2026/04/georgia_ballot_image_audit_report_-_november_general_0.pdf"
   },
   {
    "key": "ga-image-2025",
-   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, and the reports explain 17 of them: one was a county's mistake in adjudicating a write-in vote, 13 came from different versions of the election definitions (the machine's description of what is on the ballot) on one ballot-marking device and one scanner in two counties, and 3 came from a tabulation problem in one county.",
+   "where": "This report supports only the count: 1 discrepancy among 1,564,630 printed ballots; it states no cause for that one, so it is the 1 of 18 the page does not explain.Table 1 and Table 2 (p. iii): Summary Ballots Audited 1,564,630; summary ballots with QR code, 1 discrepancy. Section 2.5, Wilkinson County (p. 4).",
+   "excerpt": "We observed a discrepancy between the text on one ballot and its tabulated CVR. Unlike Hall County, this ballot image and its Dominion AuditMark were consistent; only the CVR that was used for tabulation differed. The discrepancy did not cause differences in any election outcomes.",
+   "link": "https://sos.ga.gov/sites/default/files/2025-12/georgia_image_audit_report_2025.pdf"
   },
   {
    "key": "ga-image-2026",
-   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
-   "where": "Executive Summary, p. ii (May 19 elections) and p. iv (June 16 runoff); Table 1 and Table 2 (p. iii); Table 4 and Table 5 (p. v).",
+   "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, and the reports explain 17 of them: one was a county's mistake in adjudicating a write-in vote, 13 came from different versions of the election definitions (the machine's description of what is on the ballot) on one ballot-marking device and one scanner in two counties, and 3 came from a tabulation problem in one county.",
+   "where": "This report supports the 13 and 3 causes: 16 discrepancies among 2,038,067 printed ballots in the May 19 primaries and 0 among 1,079,408 in the June 16 runoff.Executive Summary, p. ii (May 19 elections) and p. iv (June 16 runoff); Table 1 and Table 2 (p. iii); Table 4 and Table 5 (p. v).",
    "excerpt": "16 summary ballots had discrepancies between the human readable portion and the tabulated interpretation, none of which impacted election outcomes in any contest: 13 were due to different versions of election definitions between one ballot marking device and one scanner in two counties, and 3 were due to a tabulation issue in one county. [...] No summary ballots had discrepancies between the human readable portion and the tabulated interpretation.",
    "link": "https://sos.ga.gov/sites/default/files/2026-07/FINAL%20Georgia%20Image%20Audit%20Report.pdf"
   },
   {
    "key": "sc-image-2026",
    "claim": "Most were marks the scanner missed that auditors judged to be clear votes.",
-   "where": "Section 2 (Findings), \"Voter Intent and Human Error\", p. 3.",
-   "excerpt": "All 31 discrepancies reported here resulted from adjudication differences, marginal marks, or human error. Of these, 26 discrepancies resulted from Enhanced Audit reading marks made by a voter that were not picked up by the original scan but represent clear expressions of voter intent.",
+   "where": "Preceding page sentence (not separately cited): all 31 discrepancies were on hand-marked ballots, about 14,000 of the about 856,000 ballots cast.Executive Summary, p. ii (31 ballots, all hand-marked); Table 1 and Table 2, p. iii (Total Ballots 856,005; hand-marked ballots 13,988); Section 2 (Findings), \"Voter Intent and Human Error\", p. 3.",
+   "excerpt": "All 31 of these ballots with discrepancies were hand-marked. [...] Total Ballots 856,005 [...] All 31 discrepancies reported here resulted from adjudication differences, marginal marks, or human error. Of these, 26 discrepancies resulted from Enhanced Audit reading marks made by a voter that were not picked up by the original scan but represent clear expressions of voter intent.",
    "link": "https://scvotes.gov/wp-content/uploads/2026/06/1.SC_ImageAuditRpt_June2026.pdf"
   },
   {
    "key": "sc-image-2026",
    "claim": "In South Carolina's audit, 21 of about 841,000 printed ballots had no readable list of the voter's choices, even though the scanners had accepted and counted their barcodes.",
-   "where": "Section 2 (Findings), \"Unreadable Summary Ballots\", p. 4; Table 2 (p. iii): Summary Ballot, 841,485 ballots, 21 unreadable images.",
+   "where": "Section 2 (Findings), \"Unreadable Summary Ballots\", p. 4; Table 2 (p. iii): Summary Ballot, 841,485 ballots, 21 unreadable images. The report says no voter selections appeared on these images; it doesn't say whether the voters saw selections on the paper, which is why the page says only that the images showed none.",
    "excerpt": "There were 21 summary ballots across 13 counties that did not have legible, human-readable selections present. All of these ballots retained their barcodes, and thus were accepted by the scanner, but it was not possible to perform OCR or human review due to the lack of text.",
    "link": "https://scvotes.gov/wp-content/uploads/2026/06/1.SC_ImageAuditRpt_June2026.pdf"
   },
@@ -206,14 +206,14 @@
   },
   {
    "key": "mebane-bernhard",
-   "claim": "Handling mistakes happen too: in Wisconsin's 2016 presidential recount, local officials' minutes cited lost ballots in 23 wards and ballots found during the recount in 72.",
+   "claim": "Handling mistakes happen too: in Wisconsin's 2016 presidential recount, local officials' minutes cited lost ballots 23 times and ballots found during the recount 72 times.",
    "where": "Section 2, Table 5 and its note, p. 3. The table's N column is \"Number of occurrences of each reason\".",
    "excerpt": "Note: mean of nonzero differences between the recounted and original vote count in Wisconsin wards. a Number of occurrences of each reason. Multiple reasons are cited for some wards. [...] Ballots found during recount 72 1.38 3.38 [...] Lost ballots 23 −1.43 −1.17",
    "link": "https://mbernhard.com/papers/recount2016.pdf"
   },
   {
    "key": "eac-custody",
-   "claim": "Containers are sealed and logged, ballots change hands only with more than one person present, and the number of ballots is reconciled against the number of voters who signed in.",
+   "claim": "Containers are sealed and logged, most election materials need at least two witnesses when they change hands, and the number of ballots is reconciled against the number of voters who signed in.",
    "where": "Introduction, p. 3 (two witnesses); p. 7 (chain of custody forms, two signatures); Paper Ballots checklist, p. 8 (sealed containers; reconciliation).",
    "excerpt": "most election materials require at least two witnesses when being transferred [...] should document each time that an item changes custody or a procedure has been followed. [...] All ballot containers and materials have been properly sealed. [...] The total number of voted paper ballots has been reconciled against the total number of voters.",
    "link": "https://www.eac.gov/election-officials/chain-custody-best-practices"
@@ -227,10 +227,10 @@
   },
   {
    "key": "votebeat-hamtramck-25",
-   "claim": "In the November 2025 mayoral election in Hamtramck, Michigan, 37 absentee ballots were never taken out of their envelopes and counted on election night, which officials blamed on human error at the counting board.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "claim": "In the November 2025 mayoral election in Hamtramck, Michigan, 37 absentee ballots were not properly tabulated on election night, which the deputy city clerk blamed on human error at the counting board.",
+   "where": "Article body, first paragraph; published November 12, 2025 (Votebeat).",
+   "excerpt": "Thirty-seven absentee ballots were not properly tabulated on election night due to what Hamtramck Deputy City Clerk Abe Siblani called “human error at the counting board.”",
+   "link": "https://www.votebeat.org/michigan/2025/11/12/hamtramck-clerk-rana-faraj-missing-ballots"
   },
   {
    "key": "votebeat-hamtramck-26",
@@ -248,10 +248,10 @@
   },
   {
    "key": "walker22-logic",
-   "claim": "The paper would still show what the voter meant, but since the printers had presumably already passed their pre-election logic and accuracy testing, nothing before the audit would be likely to catch it.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "claim": "Before every election, officials run logic and accuracy testing: they cast test ballots with known votes and check that the tally comes out as expected.",
+   "where": "Only this sentence is cited; the reasoning after it about whether such a test would notice swapped names is the page's own and is not attributed to the paper.Abstract and Section 1 (Introduction), p. 1.",
+   "excerpt": "We find that while all states require L&A testing before every election, their implementations vary dramatically in scope, transparency, and rigorousness. [...] It typically involves casting a “test deck”—a set of ballots with known votes—on each machine, then printing the results and ensuring the tally is as expected.",
+   "link": "https://arxiv.org/abs/2207.14394"
   },
   {
    "key": "wallach19-security",
