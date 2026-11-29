@@ -10,7 +10,7 @@
   },
   {
    "key": "thompson",
-   "claim": "In a famous 1984 lecture, Ken Thompson showed how a tampered compiler, the program that turns source code into a working program, could slip a hidden back door into everything it builds, including new copies of itself, while the source code stays clean.",
+   "claim": "In a famous 1984 lecture, Ken Thompson showed how a tampered compiler, the program that turns source code into a working program, could slip a hidden back door into the programs it builds, including new copies of itself, while the source code stays clean.",
    "where": "Communications of the ACM 27(8), p. 763, Stage III (Figure 3.3 description) and Moral section",
    "excerpt": "The replacement code is a Stage I self-reproducing program that inserts both Trojan horses into the compiler. [...] We can now remove the bugs from the source of the compiler and the new binary will reinsert the bugs whenever it is compiled. Of course, the login command will remain bugged with no trace in source anywhere.",
    "link": "https://inst.eecs.berkeley.edu/~cs161/fa08/papers/p761-thompson.pdf"
@@ -102,9 +102,9 @@
   {
    "key": "ans2018",
    "claim": "A study of two statewide recounts in Wisconsin found the original tallies and the recounts differed by a fraction of a percent, and that paper ballots counted by scanners were more accurate than paper ballots counted by hand.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract, p. 100 (Election Law Journal 17(2)); see also Table 2, p. 105, and Tables 6-7, pp. 111-113. Read in the MIT DSpace copy (final published version).",
+   "excerpt": "Using the measure of absolute differences between the original tally and the recount, we find an error rate at the reporting unit level of 0.21% in 2011 and 0.59% in 2016. The 2016 error rate drops to 0.17% when write-in votes are removed from the analysis. We also find that paper ballots originally counted with optical scanners were counted more accurately than ballots originally counted by hand.",
+   "link": "https://hdl.handle.net/1721.1/134277"
   },
   {
    "key": "atkeson",
@@ -137,9 +137,9 @@
   {
    "key": "byrne-greene-everett",
    "claim": "In laboratory studies where researchers knew exactly what each voter intended, people made mistakes on about 1–2% of their choices on paper bubble ballots.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Discussion, p. 179; also Related and Previous Research, p. 173 (per-contest error rates of the authors' two earlier paper-ballot studies) and Methods, p. 174 (directed condition).",
+   "excerpt": "Paper ballots appear to have generally good usability; overall error rate for paper was just over 1.5%, which is not only lower than the error rate for lever machines and punch cards, but lower than the rates found for commercial DREs [9].",
+   "link": "https://doi.org/10.1145/1240624.1240653"
   },
   {
    "key": "brennan-2011",
@@ -259,6 +259,13 @@
    "where": "",
    "excerpt": "",
    "link": ""
+  },
+  {
+   "key": "wallach19-security",
+   "claim": "How far the paper from ballot-marking devices can be trusted depends on how they're used, and researchers still debate it.",
+   "where": "Abstract, first sentence (arXiv abstract page, current version v2, revised December 12, 2019).",
+   "excerpt": "A recent debate among election experts has considered whether electronic ballot marking devices (BMDs) have adequate security against the risks of malware.",
+   "link": "https://arxiv.org/abs/1908.01897"
   }
  ]
 }

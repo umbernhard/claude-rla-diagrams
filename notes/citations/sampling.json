@@ -11,9 +11,9 @@
   {
    "key": "barhillel-wagenaar",
    "claim": "The page generates the made-up rows to copy what studies find when people try to write down a random sequence: they switch between the two options more often than chance would, and they avoid long streaks.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Abstract, p. 428; \"The Basic Findings\", p. 434 (quoting Lopes and Oden).",
+   "excerpt": "People’s notion of randomness is biased in that they see clumps or streaks in truly random series and expect more alternation, or shorter runs, than are there. Similarly, they produce series with higher than expected alternation rates. [...] The second is that “human produced sequences have too few symmetries and long runs, too many alternations among events, and too much balancing of event frequencies over relatively short regions” [29, p. 392].",
+   "link": "https://www.sciencedirect.com/science/article/pii/019688589190029I"
   },
   {
    "key": "spotify-shuffle",
