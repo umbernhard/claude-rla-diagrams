@@ -59,22 +59,22 @@
   },
   {
    "key": "openstax-stats",
-   "claim": "Statisticians call this curve a p-value function: for each election the box could hold, it gives the chance of a sample at least this surprising if that election were the one in the box, which statisticians call a p-value.",
-   "where": "Chapter 9 key terms, entry \"p-value\". Supports the p-value definition only; that the curve plots it for each possible box is derived on the page.",
+   "claim": "The chance of getting a sample like this one purely by luck, if one particular election were the one in the box, is called a p-value.",
+   "where": "Chapter 9 key terms, entry \"p-value\". Supports only the loose definition of a p-value. That the curve plots it for every possible box, and that the two-sided p-value is double the curve, are the page's own derivation, outside the cited sentence.",
    "excerpt": "the probability that an event will happen purely by chance assuming the null hypothesis is true. The smaller the p-value, the stronger the evidence is against the null hypothesis.",
    "link": "https://openstax.org/books/introductory-statistics-2e/pages/9-key-terms"
   },
   {
    "key": "openstax-stats",
-   "claim": "The elections the two-sided test leaves unshaded form a 95% confidence interval: the range of elections we haven't ruled out, found by a method that misses the true one at most 1 time in 20.",
-   "where": "Chapter 8 key terms, entries \"Confidence Interval (CI)\" and \"Confidence Level (CL)\"; also section 8.1, \"Calculating the Confidence Interval\". The textbook's intervals are for a population mean; the page's range of elections not ruled out is the same idea applied to the box's vote count, by the page's own derivation.",
-   "excerpt": "the percent expression for the probability that the confidence interval contains the true population parameter; for example, if the CL = 90%, then in 90 out of 100 samples the interval estimate will enclose the true population parameter.",
-   "link": "https://openstax.org/books/introductory-statistics-2e/pages/8-key-terms"
+   "claim": "A method for finding a range that misses the true value at most 1 time in 20 is called a 95% confidence interval method.",
+   "where": "Section 8.1, \"A Single Population Mean using the Normal Distribution\", paragraphs on the confidence level (CL) and alpha, just after the margin-of-error formula. Supports the coverage idea only (CL is the share of intervals that contain the true value; alpha = 1 - CL is the chance of missing it). That the range of elections the two-sided test doesn't rule out is such an interval is the page's own derivation, outside the cited sentence.",
+   "excerpt": "it is more accurate to state that the confidence level is the percent of confidence intervals that contain the true population parameter when repeated samples are taken. [...] α is the probability that the interval does not contain the unknown population parameter. Mathematically, α + CL = 1.",
+   "link": "https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution"
   },
   {
    "key": "gentle",
    "claim": "That chance is the audit's risk limit: the largest chance that the audit stops short of a full hand count when the reported outcome is wrong.",
-   "where": "Section I, \"What is a risk-limiting audit?\", paragraph 4, p. 1 of the preprint (second column)",
+   "where": "Section I, \"What is a risk-limiting audit?\", paragraph 4, p. 1 of the preprint (the sentence carries over from the first column into the second)",
    "excerpt": "“Sufficiently strong” is quantified by the risk limit, the largest chance that the audit will stop short of a full hand tally when the original outcome is in fact wrong, no matter why it is wrong,",
    "link": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf"
   }
