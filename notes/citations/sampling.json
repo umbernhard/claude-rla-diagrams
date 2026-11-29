@@ -59,8 +59,8 @@
   },
   {
    "key": "openstax-stats",
-   "claim": "The chance that a result happens purely by luck, assuming one particular election is the one in the box, is called a p-value.",
-   "where": "Chapter 9 key terms, entry \"p-value\". Supports only the loose definition of a p-value. That the curve plots it for every possible box, and that the two-sided p-value is double the curve, are the page's own derivation, outside the cited sentence.",
+   "claim": "The chance that an event happens purely by luck, assuming a particular hypothesis is true, is called a p-value.",
+   "where": "Chapter 9 key terms, entry \"p-value\" (source says 'null hypothesis'; the page says 'a particular hypothesis'). That the event is a sample like this one, that the hypothesis is one election being in the box, that the curve plots it for every possible box, and that the two-sided p-value is double the curve, are the page's own derivation, in the uncited sentences after it.",
    "excerpt": "the probability that an event will happen purely by chance assuming the null hypothesis is true. The smaller the p-value, the stronger the evidence is against the null hypothesis.",
    "link": "https://openstax.org/books/introductory-statistics-2e/pages/9-key-terms"
   },
