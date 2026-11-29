@@ -192,8 +192,8 @@
   },
   {
    "key": "appel-demillo-stark",
-   "claim": "Appel, DeMillo and Stark argue the printout can't be trusted however the devices are used.",
-   "where": "Accepted manuscript dated February 14, 2020: Section 1, p. 10; Section 6, p. 20.",
+   "claim": "Appel, DeMillo and Stark argue that no testing or checking procedure can make current BMD printouts a trustworthy record.",
+   "where": "Accepted manuscript dated February 14, 2020: Section 2 (Background), p. 10; Section 6, p. 20.",
    "excerpt": "BMD printout is not a trustworthy record",
    "link": "https://www.stat.berkeley.edu/~stark/Preprints/appelEtal20.pdf"
   },
@@ -256,7 +256,7 @@
   {
    "key": "wallach19-security",
    "claim": "Wallach argues careful design and auditing can manage the risk.",
-   "where": "Section on mitigations, p. 11 (arXiv v2).",
+   "where": "Section 8 (Discussion and Conclusions), p. 11 (arXiv v2).",
    "excerpt": "can be mitigated through human-centered ballot design, careful auditing procedures, and suitable election emergency laws.",
    "link": "https://arxiv.org/abs/1908.01897"
   }
