@@ -128,15 +128,8 @@
    "link": ""
   },
   {
-   "key": "byrne2017",
-   "claim": "In laboratory studies where researchers knew exactly what each voter intended, people made mistakes on about 1–2% of their choices on paper bubble ballots.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
-  },
-  {
    "key": "byrne-greene-everett",
-   "claim": "In laboratory studies where researchers knew exactly what each voter intended, people made mistakes on about 1–2% of their choices on paper bubble ballots.",
+   "claim": "In a laboratory study, voters made mistakes on just over 1.5% of their choices on paper ballots.",
    "where": "Discussion, p. 179; also Related and Previous Research, p. 173 (per-contest error rates of the authors' two earlier paper-ballot studies) and Methods, p. 174 (directed condition).",
    "excerpt": "Paper ballots appear to have generally good usability; overall error rate for paper was just over 1.5%, which is not only lower than the error rate for lever machines and punch cards, but lower than the rates found for commercial DREs [9].",
    "link": "https://doi.org/10.1145/1240624.1240653"
@@ -199,9 +192,9 @@
   },
   {
    "key": "appel-demillo-stark",
-   "claim": "How far the paper from ballot-marking devices can be trusted depends on how they're used, and researchers still debate it.",
-   "where": "Accepted manuscript dated February 14, 2020: Section 1, p. 5 (summary bullets); Section 6 \"Parallel testing of BMDs\", p. 19.",
-   "excerpt": "Therefore BMDs should not be used by voters who are able to mark an optical-scan ballot with a pen. [...] Wallach [41] has proposed (in response to earlier drafts of this paper) that contestability/defensibility failure of BMDs could be mitigated by parallel testing, which he also calls “live auditing.”",
+   "claim": "Appel, DeMillo and Stark argue the printout can't be trusted however the devices are used.",
+   "where": "Accepted manuscript dated February 14, 2020: Section 1, p. 10; Section 6, p. 20.",
+   "excerpt": "BMD printout is not a trustworthy record",
    "link": "https://www.stat.berkeley.edu/~stark/Preprints/appelEtal20.pdf"
   },
   {
@@ -262,9 +255,9 @@
   },
   {
    "key": "wallach19-security",
-   "claim": "How far the paper from ballot-marking devices can be trusted depends on how they're used, and researchers still debate it.",
-   "where": "Abstract, first sentence (arXiv abstract page, current version v2, revised December 12, 2019).",
-   "excerpt": "A recent debate among election experts has considered whether electronic ballot marking devices (BMDs) have adequate security against the risks of malware.",
+   "claim": "Wallach argues careful design and auditing can manage the risk.",
+   "where": "Section on mitigations, p. 11 (arXiv v2).",
+   "excerpt": "can be mitigated through human-centered ballot design, careful auditing procedures, and suitable election emergency laws.",
    "link": "https://arxiv.org/abs/1908.01897"
   }
  ]
