@@ -18,37 +18,37 @@
   {
    "key": "spotify-shuffle",
    "claim": "Their conclusion: \"they don't like perfect randomness.\"",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Opening paragraph; section \"Gambler’s fallacy\", last paragraph (blog post, no page numbers)",
+   "excerpt": "We noticed some users complaining about our shuffling algorithm playing a few songs from the same artist right after each other. [...] We learned that they don’t like perfect randomness.",
+   "link": "https://web.archive.org/web/20241231082824/https://engineering.atspotify.com/2014/02/how-to-shuffle-songs/"
   },
   {
    "key": "co-seed",
    "claim": "In Colorado, for example, the seed is a number of at least 20 digits, made at a public meeting after Election Day by rolling a ten-sided die once per digit, and members of the public are invited to do the rolling.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Body of the notice, first and second paragraphs (web page, no page numbers)",
+   "excerpt": "The meeting will be convened the 13th day after Election Day in accordance with Election Rule 25.2.2 (i). [...] The seed is a number consisting of at least 20 digits, and each digit will be selected in order by sequential rolls of a 10-sided die. Members of the public will be invited to roll individual die as part of this public meeting, and are also invited to watch in person or via live stream on Zoom.",
+   "link": "https://web.archive.org/web/20250207161927/https://coloradosos.gov/pubs/elections/RLA/2024/primary/noticePublicMeeting.html"
   },
   {
    "key": "ri-pilot",
    "claim": "Rhode Island's 2019 audit pilots did the same: observers rolled 20 ten-sided dice in public, which took about 14 minutes.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "\"Generating the Random Seed and Ballot Sample\", p. 28 (PDF page); timing list under \"Rolling dice & recording random seed\", p. 33 (PDF page)",
+   "excerpt": "twenty ten-sided dice of different colors were placed in another hat. Observers took turns drawing name slips from the first hat. The observers whose names were drawn then took turns drawing and rolling a die, until 20 names had been drawn. [...] Rolling 20 ten-sided dice and recording the numbers took 14 minutes.",
+   "link": "https://www.brennancenter.org/our-work/research-reports/pilot-implementation-study-risk-limiting-audit-methods-state-rhode-island"
   },
   {
    "key": "hall08-improving",
    "claim": "California's long-standing 1% manual tally, for example, hand counts every ballot from a randomly chosen 1% of precincts.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 2.1 \"The Manual Tally Process in California\", p. 2 (legal definition, then bullet list); \"over 43 years\" in the same section",
+   "excerpt": "[The] “One percent manual tally” is the public process of manually tallying votes in 1 percent of the precincts, selected at random by the elections official, and in one precinct for each race not included in the randomly selected precincts. [...] It is conducted over all races in 1% of precincts (or at least one precinct), randomly chosen.",
+   "link": "https://static.usenix.org/events/evt08/tech/full_papers/hall/hall.pdf"
   },
   {
    "key": "evil-zombies",
    "claim": "Careful audits treat it as the ballot most damaging to the reported outcome, so a missing ballot can only make the audit harder to pass, never easier.",
-   "where": "",
-   "excerpt": "",
-   "link": ""
+   "where": "Section 2 \"Ballot-level comparison audits and ballot-polling audits\", p. 3 (end of section, left column)",
+   "excerpt": "If a ballot cannot be found (because the manifest is wrong—either because it lists a ballot that is not there, or because it does not list all the ballots), pretend that the audit actually finds a ballot, an evil zombie ballot that shows whatever would increase the P-value the most.",
+   "link": "https://arxiv.org/abs/1207.3413"
   },
   {
    "key": "kir-4",
