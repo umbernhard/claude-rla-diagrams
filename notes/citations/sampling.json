@@ -56,6 +56,27 @@
    "where": "",
    "excerpt": "",
    "link": ""
+  },
+  {
+   "key": "openstax-stats",
+   "claim": "Statisticians call this curve a p-value function: for each election the box could hold, it gives the chance of a sample at least this surprising if that election were the one in the box, which statisticians call a p-value.",
+   "where": "Chapter 9 key terms, entry \"p-value\". Supports the p-value definition only; that the curve plots it for each possible box is derived on the page.",
+   "excerpt": "the probability that an event will happen purely by chance assuming the null hypothesis is true. The smaller the p-value, the stronger the evidence is against the null hypothesis.",
+   "link": "https://openstax.org/books/introductory-statistics-2e/pages/9-key-terms"
+  },
+  {
+   "key": "openstax-stats",
+   "claim": "The elections the two-sided test leaves unshaded form a 95% confidence interval: the range of elections we haven't ruled out, found by a method that misses the true one at most 1 time in 20.",
+   "where": "Chapter 8 key terms, entries \"Confidence Interval (CI)\" and \"Confidence Level (CL)\"; also section 8.1, \"Calculating the Confidence Interval\". The textbook's intervals are for a population mean; the page's range of elections not ruled out is the same idea applied to the box's vote count, by the page's own derivation.",
+   "excerpt": "the percent expression for the probability that the confidence interval contains the true population parameter; for example, if the CL = 90%, then in 90 out of 100 samples the interval estimate will enclose the true population parameter.",
+   "link": "https://openstax.org/books/introductory-statistics-2e/pages/8-key-terms"
+  },
+  {
+   "key": "gentle",
+   "claim": "That chance is the audit's risk limit: the largest chance that the audit stops short of a full hand count when the reported outcome is wrong.",
+   "where": "Section I, \"What is a risk-limiting audit?\", paragraph 4, p. 1 of the preprint (second column)",
+   "excerpt": "“Sufficiently strong” is quantified by the risk limit, the largest chance that the audit will stop short of a full hand tally when the original outcome is in fact wrong, no matter why it is wrong,",
+   "link": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf"
   }
  ]
 }
