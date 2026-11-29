@@ -56,6 +56,27 @@
    "where": "",
    "excerpt": "",
    "link": ""
+  },
+  {
+   "key": "openstax-stats",
+   "claim": "The chance that an event happens purely by luck, assuming the null hypothesis (the particular claim being tested) is true, is called a p-value.",
+   "where": "Chapter 9 key terms, entry \"p-value\". That the event is a sample like this one, that the hypothesis is one election being in the box, that the curve plots it for every possible box, and that the two-sided p-value is double the curve, are the page's own derivation, in the uncited sentences after it.",
+   "excerpt": "the probability that an event will happen purely by chance assuming the null hypothesis is true. The smaller the p-value, the stronger the evidence is against the null hypothesis.",
+   "link": "https://openstax.org/books/introductory-statistics-2e/pages/9-key-terms"
+  },
+  {
+   "key": "openstax-stats",
+   "claim": "A 95% confidence interval comes from a method that, when samples are taken over and over, gives a range containing the true value 95% of the time.",
+   "where": "Section 8.1, \"A Single Population Mean using the Normal Distribution\", paragraphs on the confidence level (CL) and alpha, just after the margin-of-error formula. Supports the coverage idea only (CL is the share of intervals that contain the true value; alpha = 1 - CL is the chance of missing it). That the range of elections the two-sided test doesn't rule out is such an interval is the page's own derivation, outside the cited sentence.",
+   "excerpt": "it is more accurate to state that the confidence level is the percent of confidence intervals that contain the true population parameter when repeated samples are taken. [...] α is the probability that the interval does not contain the unknown population parameter. Mathematically, α + CL = 1.",
+   "link": "https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution"
+  },
+  {
+   "key": "gentle",
+   "claim": "That chance is the audit's risk limit: the largest chance that the audit stops short of a full hand count when the reported outcome is wrong.",
+   "where": "Section I, \"What is a risk-limiting audit?\", first paragraph of the right column, p. 1 of the preprint",
+   "excerpt": "“Sufficiently strong” is quantified by the risk limit, the largest chance that the audit will stop short of a full hand tally when the original outcome is in fact wrong, no matter why it is wrong,",
+   "link": "https://www.stat.berkeley.edu/~stark/Preprints/gentle12.pdf"
   }
  ]
 }

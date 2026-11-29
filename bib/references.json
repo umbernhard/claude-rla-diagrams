@@ -7882,6 +7882,18 @@
    "url": "https://engineering.atspotify.com/2014/02/how-to-shuffle-songs",
    "note": "Listeners complained that a truly random shuffle sometimes played the same artist several times in a row, so Spotify switched to a shuffle that spreads each artist's songs out.",
    "source": "checked against the document or its publisher"
+  },
+  {
+   "key": "openstax-stats",
+   "group": "stats",
+   "authors": "Barbara Illowsky and Susan Dean",
+   "title": "Introductory Statistics 2e",
+   "venue": "OpenStax (CC BY 4.0)",
+   "year": 2023,
+   "url": "https://openstax.org/details/books/introductory-statistics-2e",
+   "fulltext": "https://openstax.org/details/books/introductory-statistics-2e",
+   "note": "Open textbook. Confidence intervals and confidence levels: section 8.1 and the chapter 8 key terms. P-value: the chapter 9 key terms.",
+   "source": "checked against the document or its publisher"
   }
  ]
 }
