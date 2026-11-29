@@ -79,7 +79,7 @@ for n in (10, 50, 100, 300):
 
 expect_on_page('sampling.html', '1 − 1/20 = 95%')
 expect_on_page('sampling.html', 'a sample of a size chosen in advance')
-expect_on_page('sampling.html', "The two-sided test's p-value is double the curve")
+expect_on_page('sampling.html', "so the test allows for both by doubling it")
 expect_on_page('sampling.html', 'the elections that aren\'t in the darker shading, the ones the two-sided test did not rule out')
 expect_on_page('sampling.html', 'as long as we look once, at a sample size chosen in advance')
 expect_on_page('sampling.html', 'looking once at a single, pre-chosen sample size')
