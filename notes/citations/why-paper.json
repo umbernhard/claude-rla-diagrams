@@ -116,9 +116,9 @@
   {
    "key": "ri-pilot",
    "claim": "The final hand counts matched the original results exactly.",
-   "where": "Report p. 38, section \"3. Batch Comparison\" (Rhode Island pilot RLAs, January 2019; report dated August 2019).",
-   "excerpt": "In a few batches the two hashmarkers’ counts did not match, in those cases, the teams had to recount those batches. Likewise, a sort-and-stack team had to redo the process for one contest because, while re-checking the stacks, they realized that they had mixed up stacks between candidates. [...] Both methods produced results that matched the original results exactly",
-   "link": "https://www.brennancenter.org/our-work/research-reports/pilot-implementation-study-risk-limiting-audit-methods-state-rhode-island"
+   "where": "",
+   "excerpt": "",
+   "link": ""
   },
   {
    "key": "ans-reeves",
@@ -144,9 +144,9 @@
   {
    "key": "bajcsy",
    "claim": "A NIST study of ballots from a 2009 California election found that about 4.9% of marks were \"marginal\": check marks, crosses, and partial or light fills that a scanner can't reliably classify.",
-   "where": "Section 3 (analysis of the ballot image dataset), p. 6. Data: Humboldt County, California May 2009 election; the analysis used 1,600 of the 26,000 available ballot images (Section 2, p. 2).",
-   "excerpt": "This analysis resulted in 461 marginal marks, 4984 non-votes, and 4431 votes. The marginal marks constituted about 4.9 % of total ballot marks.",
-   "link": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8069.pdf"
+   "where": "",
+   "excerpt": "",
+   "link": ""
   },
   {
    "key": "ga-image-2024",
@@ -158,9 +158,9 @@
   {
    "key": "ga-image-2025",
    "claim": "Among about 9.7 million printed ballots, the same audits found 18 discrepancies, all traced to configuration, tabulation or adjudication problems.",
-   "where": "Table 1, Table 2 (p. iii); Section 2.4 Hall County and 2.5 Wilkinson County (p. 4). The Executive Summary (p. ii) mentions discrepancies on two summary ballots; Table 2 counts one because the Hall County case was recertified and excluded.",
-   "excerpt": "Summary Ballots Audited 1,564,630 [...] We observed a discrepancy between the text on one ballot and its tabulated CVR. Unlike Hall County, this ballot image and its Dominion AuditMark were consistent; only the CVR that was used for tabulation differed. [...] Due to recertification, this discrepancy is not included in the data included in this report.",
-   "link": "https://sos.ga.gov/sites/default/files/2025-12/georgia_image_audit_report_2025.pdf"
+   "where": "",
+   "excerpt": "",
+   "link": ""
   },
   {
    "key": "ga-image-2026",
@@ -172,7 +172,7 @@
   {
    "key": "sc-image-2026",
    "claim": "Most were marks the scanner missed that auditors judged to be clear votes.",
-   "where": "Section 2 (Findings), \"Voter Intent and Human Error\", p. 3; Executive Summary, p. ii.",
+   "where": "Section 2 (Findings), \"Voter Intent and Human Error\", p. 3.",
    "excerpt": "All 31 discrepancies reported here resulted from adjudication differences, marginal marks, or human error. Of these, 26 discrepancies resulted from Enhanced Audit reading marks made by a voter that were not picked up by the original scan but represent clear expressions of voter intent.",
    "link": "https://scvotes.gov/wp-content/uploads/2026/06/1.SC_ImageAuditRpt_June2026.pdf"
   },
