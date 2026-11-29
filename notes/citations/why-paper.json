@@ -192,9 +192,9 @@
   },
   {
    "key": "appel-demillo-stark",
-   "claim": "Appel, DeMillo and Stark argue that no testing or checking procedure can make current BMD printouts a trustworthy record.",
-   "where": "Accepted manuscript dated February 14, 2020: Section 2 (Background), p. 10; Section 6, p. 20.",
-   "excerpt": "BMD printout is not a trustworthy record",
+   "claim": "Appel, DeMillo and Stark argue that audits of current ballot-marking device printouts cannot make them a trustworthy record, and that even parallel testing could at best make them contestable, not defensible.",
+   "where": "Accepted manuscript dated February 14, 2020: Section 2 (Background), p. 10; Section 5, p. 17; Section 6, p. 20.",
+   "excerpt": "BMD printout is not a trustworthy record | p. 17: In all BMD systems currently on the market, and in all BMD systems certified by the EAC, the printed ballot or ballot summary is the only channel by which voters can verify the correct recording of their ballots, independently of the computers. The analysis in this paper applies to all of those BMD systems. | p. 20: With a sufficiently high rate of parallel testing, and a sufficiently sophisticated randomization of auditor behavior, it may be possible to make BMDs with parallel testing contestable: an audit could detect and prove mismarking of paper ballots. But BMDs with parallel testing is not defensible.",
    "link": "https://www.stat.berkeley.edu/~stark/Preprints/appelEtal20.pdf"
   },
   {
