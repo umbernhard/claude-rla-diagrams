@@ -1,0 +1,33 @@
+{
+ "_about": "Every concept on every page and the sections that present it (STANDARDS.md, 'Every concept, two or three ways'). Section ids are the h2 id of a section, 'label:<aria-label>' for a section without a heading, or 'header' for the page introduction. 'framing': true marks an introduction or closing that sets up or sums up the page rather than teaching a concept; it is exempt from the two-ways rule. A concept shown fewer than two ways needs 'covered_by' (another concept on the page whose visual or interactive also carries it) and a 'reason'. FIRST DRAFT, generated from the page structure on 2026-11-29: the author should check the groupings and names.",
+ "pages": {
+  "why-paper.html": [
+   {"concept": "Introduction: software independence", "framing": true, "prose": ["header"]},
+   {"concept": "Software can change votes without a trace", "prose": ["sTrust"], "visual": ["t1"], "interactive": ["t1"]},
+   {"concept": "The paper doesn't move", "prose": ["s2"], "visual": ["t2"], "interactive": ["t2"]},
+   {"concept": "Hand counts make small, honest mistakes", "prose": ["s3", "label:Recounts"], "visual": ["t3"], "interactive": ["t3"]},
+   {"concept": "Every kind of ballot has trade-offs", "prose": ["sNotEqual"]},
+   {"concept": "Paper has to be protected", "prose": ["s4"]},
+   {"concept": "Where this leaves us", "framing": true, "prose": ["s5"]}
+  ],
+  "sampling.html": [
+   {"concept": "Introduction", "framing": true, "prose": ["header"]},
+   {"concept": "An election, drawn as a picture", "prose": ["s0"], "visual": ["zTitle"], "interactive": ["zTitle"]},
+   {"concept": "There is no order of voting", "prose": ["s1", "label:Why the order of voting doesn't matter"], "visual": ["oTitle"], "interactive": ["oTitle"]},
+   {"concept": "An unmixed box can mislead", "prose": ["label:Which ballots, not which order"], "visual": ["aTitle"], "interactive": ["aTitle"]},
+   {"concept": "People are bad at randomness", "prose": ["s2"], "visual": ["rTitle", "sTitle"], "interactive": ["sTitle"]},
+   {"concept": "Pseudo-random numbers and public seeds", "prose": ["label:Random numbers in a real audit", "label:Seeds in a real audit"], "visual": ["gTitle", "qTitle"], "interactive": ["gTitle", "qTitle"]},
+   {"concept": "Ballot manifests", "prose": ["sM"], "visual": ["mTitle"], "interactive": ["mTitle"]},
+   {"concept": "From a manifest to a sample", "prose": ["sN", "label:Drawing one at a time"], "visual": ["nTitle"], "interactive": ["nTitle"]},
+   {"concept": "When the manifest is wrong", "prose": ["label:When the manifest is wrong", "label:Missing ballots and an independent manifest"], "visual": ["wTitle"], "interactive": ["wTitle"]},
+   {"concept": "What a random sample looks like", "prose": ["sF"], "visual": ["bTitle", "cTitle"], "interactive": ["bTitle", "cTitle"]},
+   {"concept": "Random samples look like the box", "prose": ["s3"], "visual": ["eTitle"], "interactive": ["eTitle"]},
+   {"concept": "Which elections could have produced this sample", "prose": ["label:Ruling elections out", "label:Why ruled-out elections come back"], "visual": ["dTitle"], "interactive": ["dTitle"]},
+   {"concept": "The result that matters", "prose": ["s4"]}
+  ],
+  "ballot-polling.html": [
+   {"concept": "Every possible election", "prose": ["header"], "visual": ["fanTitle"], "interactive": ["fanTitle"]},
+   {"concept": "From possible outcomes to an audit", "prose": ["bridgeTitle"], "visual": ["smTitle", "figTitle", "llrTitle"], "interactive": ["smTitle", "figTitle"]}
+  ]
+ }
+}

@@ -43,6 +43,14 @@ The page is a single self-contained HTML file. Open it in a browser, or turn on 
 
 Citations are written as `<sup class="fn" data-ref="KEY">` (or the placeholder `[[KEY]]`) with a matching `<li data-ref="KEY">` in the page's References section. Run `python3 tools/refs.py page.html` after editing to renumber citations in order of appearance and reorder the list.
 
+Each page's citations are logged in `notes/citations/<page>.json`: the sentence, where in the source it's supported, a short excerpt and the link where the excerpt can be read. Bib entries can carry `fulltext` (an open full-text link) or `fulltext_note` (why there isn't one, and when someone looked).
+
+## Standards and checks
+
+[`STANDARDS.md`](STANDARDS.md) is the rulebook for every page: who the reader is, how claims are derived or cited, correctness, flow, and presenting each concept two or three ways. [`notes/concepts.json`](notes/concepts.json) lists each page's concepts and the sections that present them. Scripts in [`verify/`](verify/) recompute numbers the pages state.
+
+`python3 tools/check.py` runs the mechanical checks; `--full` adds the verify scripts and a headless-browser test of every page (needs `pip install playwright && playwright install chromium`); `--base-ref origin/main` reports only what a branch changed. Work done by the developer and QA agents is merged only after QA approves it against these standards.
+
 ## Notes
 
 [`notes/sampling.md`](notes/sampling.md) covers the sampling page: its structure, the feedback behind it, and open items, including a planned page on software independence.

@@ -31,6 +31,8 @@ def render(e):
     parts.append('.')
     if e.get('doi'):
         parts.append(f' <a href="https://doi.org/{esc(e["doi"])}">doi:{esc(e["doi"])}</a>.')
+    if e.get('fulltext') and e['fulltext'] != e.get('url'):
+        parts.append(f' <a href="{esc(e["fulltext"])}">Full text</a>.')
     if e.get('note'):
         parts.append(' ' + esc(e['note']))
     if e['key'] in cited:
