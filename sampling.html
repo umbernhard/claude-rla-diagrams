@@ -176,6 +176,8 @@ sup.fn a:hover { text-decoration: underline; }
 .mtab td small { display: block; color: var(--ink-3); font-size: .78rem; }
 .mtab tr.pending td { color: var(--ink-3); }
 .mtab tr.hit td { background: color-mix(in srgb, var(--reported) 12%, transparent); }
+.mtab td.hl { background: color-mix(in srgb, var(--tie) 16%, transparent); color: var(--ink); font-weight: 600; }
+.ftab td.num { font-size: 1.1rem; }
 .mtab tfoot td { border-bottom: 0; font-weight: 600; color: var(--ink); }
 .bal.n { color: var(--ink-3); font-size: .62rem; opacity: 1; transition: border-color .2s, color .2s, background .2s; }
 .bal.n.c { border-color: var(--ink-3); color: var(--ink-2); }
@@ -602,7 +604,36 @@ sup.fn a:hover { text-decoration: underline; }
       </tbody>
     </table>
     <p>So an audit can't overturn a correct outcome. The worst it can do to one is cost a full hand count. The only harmful mistake is confirming an outcome that's wrong, and that's the chance the one-sided test keeps below its line, looking once at a single, pre-chosen sample size. That chance is the audit's <i>risk limit</i>: the largest chance that the audit stops short of a full hand count when the reported outcome is wrong.<sup class="fn" data-ref="gentle"><a href="#ref-gentle" id="cite-gentle" aria-label="Reference 10">10</a></sup> Everything else is about efficiency: how often, and how soon, an audit confirms an outcome that's right.</p>
-    <p>One trap remains, the one the figure showed: an audit that checks after every ballot gets many chances to be fooled, so it can't simply stop the first time the sample looks rare. That raises the question the next part takes up: can an audit check as it goes, keep its risk limit, and use even fewer ballots? One way weighs the reported result against a tie, with what statisticians call a likelihood ratio. Others build on the one-sided tests from this page.</p>
+  </section>
+
+  <section class="figure" aria-labelledby="fTitle">
+    <h2 id="fTitle">Run 1,000 audits</h2>
+    <p>The table above says the one harmful mistake is capped. Here you can count how often each of the four outcomes happens. The box holds 1,000 ballots. Each audit draws 50 ballots without putting any back, and looks once. If 32 or more of the 50 ballots are for Alice, the one-sided test from the last figure rules out the tie at 1 in 20, and the audit confirms Alice. Otherwise it goes to a full hand count. Fifty ballots is enough to confirm a 600–400 box only part of the time, about 33 in 100 audits. The box really holds 600–400 until you change it.</p>
+    <p>Try this: put a tie in the box and run the audits. Alice's reported win is wrong, and the wrong confirmations should almost always stay under 50 of the 1,000 audits (the exact chance of confirming a tie is about 29 in 1,000). Run it a few times: the count moves, the cap doesn't.</p>
+    <div class="row">
+      <span class="chips-label" id="fTruthLbl">What's really in the box</span>
+      <div class="seg" role="group" aria-labelledby="fTruthLbl">
+        <button id="fBoxRep" type="button" aria-pressed="true">As reported, 600–400</button>
+        <button id="fBoxTie" type="button" aria-pressed="false">A tie, 500–500</button>
+        <button id="fBoxBob" type="button" aria-pressed="false">Bob won, 450–550</button>
+      </div>
+    </div>
+    <div class="row">
+      <div class="actions"><button id="fRun" class="primary" type="button">Run 1,000 audits</button></div>
+    </div>
+    <table class="mtab ftab" aria-label="Counts of 1,000 audits by outcome">
+      <thead><tr><th scope="col"></th><th scope="col">The audit confirms</th><th scope="col">The audit goes to a full hand count</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">The reported winner really won</th><td class="num" id="fWinConf">–</td><td class="num" id="fWinHand">–</td></tr>
+        <tr><th scope="row">The reported winner really lost</th><td class="num hl" id="fLoseConf">–</td><td class="num" id="fLoseHand">–</td></tr>
+      </tbody>
+    </table>
+    <div id="fOut" class="out" aria-live="polite"><p>No audits run yet.</p></div>
+    <p class="caption">The highlighted cell is the one mistake that matters. Here a tie counts as the reported winner not really winning, since Alice's win would be wrong. This is a simplification: a real audit that doesn't confirm after its first ballots keeps drawing more before it goes to a full hand count, and it uses a sample size suited to the margin. The next page covers that.</p>
+  </section>
+
+  <section class="prose" aria-label="Looking once, and the trap of looking again">
+    <p>The figure looked once, at 50 ballots chosen in advance, and that's what keeps the risk limit. One trap remains, the one the earlier figure showed, where an election was ruled out and then came back. An audit that checks after every ballot gets many chances to be fooled, so it can't simply stop the first time the sample looks rare. That raises the question the next part takes up: can an audit check as it goes, keep its risk limit, and use even fewer ballots? One way weighs the reported result against a tie, with what statisticians call a likelihood ratio. Others build on the one-sided tests from this page.</p>
     <a class="next" href="ballot-polling.html">Next: ballot polling audits →</a>
     <p class="fine" style="margin-top:1rem">Simplifications on this page: one contest, two candidates, one vote per ballot, no blank or invalid ballots, and ballots aren't put back after they're drawn.</p>
   </section>
@@ -1452,7 +1483,42 @@ sup.fn a:hover { text-decoration: underline; }
     return { render };
   })();
 
-  const renderAll = () => { FZ.render(); FO.render(); FR.render(); FA.render(); FB.render(); FC.render(); FE.render(); FD.render(); };
+  // ============================================================ F: run 1,000 audits
+  const FF = (() => {
+    const N = 1000, SAMPLE = 50, TIE = 500, ONE = 1 / 20, BOXES = { rep: 600, tie: 500, bob: 450 }, RUNS = 1000;
+    // smallest Alice count in a sample of SAMPLE that rules out the tie (same one-sided rule as the figure above)
+    let need = 0; { const up = x => { let u = 0; for (let k = x; k <= SAMPLE; k++) u += hyp(N, TIE, SAMPLE, k); return u; };
+      while (need <= SAMPLE && up(need) >= ONE) need++; }
+    const st = { box: 'rep', res: null };
+    const perm = new Uint8Array(N);
+    function run() {
+      perm.fill(0); perm.fill(1, 0, BOXES[st.box]);
+      let conf = 0;
+      for (let r = 0; r < RUNS; r++) {
+        let a = 0;
+        for (let i = 0; i < SAMPLE; i++) { const j = i + Math.floor(Math.random() * (N - i)), t = perm[i]; perm[i] = perm[j]; perm[j] = t; a += perm[i]; }
+        if (a >= need) conf++;
+      }
+      st.res = conf;
+    }
+    function render() {
+      const won = st.box === 'rep', r = st.res, set = (id, v) => { $(id).textContent = v; };
+      const cells = ['fWinConf', 'fWinHand', 'fLoseConf', 'fLoseHand'];
+      if (r === null) { cells.forEach(id => set(id, '–')); $('fOut').innerHTML = '<p>No audits run yet.</p>'; return; }
+      set('fWinConf', won ? r : 0); set('fWinHand', won ? RUNS - r : 0); set('fLoseConf', won ? 0 : r); set('fLoseHand', won ? 0 : RUNS - r);
+      $('fOut').innerHTML = won
+        ? `<p>The box holds 600–400, so Alice really won. <b>${r}</b> of the ${RUNS.toLocaleString('en-US')} audits confirmed her, cheaply. The other <b>${RUNS - r}</b> went to a full hand count, which agreed.</p>`
+        : `<p>Alice's win is wrong in this box. <b>${r}</b> of the ${RUNS.toLocaleString('en-US')} audits confirmed it anyway, the one mistake that matters. The other <b>${RUNS - r}</b> went to a full hand count, which corrected the outcome.</p>`;
+    }
+    const pick = key => { st.box = key; st.res = null; for (const [id, k] of [['fBoxRep', 'rep'], ['fBoxTie', 'tie'], ['fBoxBob', 'bob']]) $(id).setAttribute('aria-pressed', String(k === key)); render(); };
+    $('fRun').addEventListener('click', () => { run(); render(); });
+    $('fBoxRep').addEventListener('click', () => pick('rep'));
+    $('fBoxTie').addEventListener('click', () => pick('tie'));
+    $('fBoxBob').addEventListener('click', () => pick('bob'));
+    return { render };
+  })();
+
+  const renderAll = () => { FF.render(); FZ.render(); FO.render(); FR.render(); FA.render(); FB.render(); FC.render(); FE.render(); FD.render(); };
   renderAll();
   new ResizeObserver(renderAll).observe(document.querySelector('.wrap'));
   const recolor = () => { C = css(); renderAll(); };
