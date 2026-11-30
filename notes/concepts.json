@@ -23,7 +23,8 @@
    {"concept": "What a random sample looks like", "prose": ["sF"], "visual": ["bTitle", "cTitle"], "interactive": ["bTitle", "cTitle"]},
    {"concept": "Random samples look like the box", "prose": ["s3"], "visual": ["eTitle"], "interactive": ["eTitle"]},
    {"concept": "Which elections could have produced this sample", "prose": ["label:Ruling elections out", "label:Why ruled-out elections come back"], "visual": ["dTitle"], "interactive": ["dTitle"]},
-   {"concept": "The result that matters", "prose": ["s4"]}
+   {"concept": "The result that matters", "prose": ["s4"], "visual": ["fTitle"], "interactive": ["fTitle"]},
+   {"concept": "Closing: looking once, and the trap of looking again", "framing": true, "prose": ["label:Looking once, and the trap of looking again"]}
   ],
   "ballot-polling.html": [
    {"concept": "Every possible election", "prose": ["header"], "visual": ["fanTitle"], "interactive": ["fanTitle"]},
